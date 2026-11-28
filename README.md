@@ -12,5 +12,5 @@ This repository contains the complete implementation, analysis notebooks, and in
 
 ## Tools & Technologies
 * **Languages:** Python (Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn)
-* **BI & Visualization:** Power BI / Tableau
-* **Environment:** Jupyter Notebook / VS Code
+* **BI & Visualization:** Power BI 
+* **Environment:** Google Colab
